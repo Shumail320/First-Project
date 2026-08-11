@@ -13,7 +13,7 @@ const BarChart = () => {
       <ResponsiveBar
         data={data}
         keys={["sales"]}
-        indexBy="month"
+        indexBy="months"
         margin={{ top: 30, right: 30, bottom: 50, left: 50 }}
         padding={0.3}
         valueScale={{ type: "linear" }}
