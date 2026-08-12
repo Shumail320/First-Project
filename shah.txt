@@ -1,0 +1,29 @@
+git init
+ git add .
+ git commit -m ""
+ git status
+ git show
+  git show --oneline
+  git restore
+  git diff
+  git restore --staged filename
+  git diff --staged filename
+  git reset // soft reset and hard reset
+  git reset --soft 
+  git branch
+  git branch branchname
+  modification should be made in new branch not in main branch
+  git switch branchname
+  git merge branchname
+  git switch -c
+  git branch -d
+  git branch -D by force
+  
+
+
+
+
+
+
+
+  
